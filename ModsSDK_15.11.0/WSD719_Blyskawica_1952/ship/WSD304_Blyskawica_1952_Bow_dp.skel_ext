@@ -1,0 +1,23 @@
+<WSD304_Blyskawica_1952_Bow_dp.skel_ext>
+	<exported>	false	</exported>
+	<node>
+		<identifier>	DP_bow_left	</identifier>
+		<parent>	Bow	</parent>
+		<transform>
+			<row0>	-0.2591 0.7038 -0.0008 0.0000	</row0>
+			<row1>	-0.6960 -0.2562 0.1114 0.0000	</row1>
+			<row2>	0.1042 0.0393 0.7417 0.0000	</row2>
+			<row3>	-0.2090 0.1590 2.8370 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	DP_bow_right	</identifier>
+		<parent>	Bow	</parent>
+		<transform>
+			<row0>	0.2572 0.7045 0.0040 0.0000	</row0>
+			<row1>	0.7015 -0.2564 0.0681 0.0000	</row1>
+			<row2>	0.0653 -0.0196 -0.7469 0.0000	</row2>
+			<row3>	0.2050 0.1590 2.8370 1.0000	</row3>
+		</transform>
+	</node>
+</WSD304_Blyskawica_1952_Bow_dp.skel_ext>

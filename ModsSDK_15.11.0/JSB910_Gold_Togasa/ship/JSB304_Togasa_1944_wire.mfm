@@ -1,0 +1,10 @@
+<JSB304_Togasa_1944_wire.mfm>
+	<fx>	PnFMods/ModsSDK.zip/JSB910_Gold_Togasa/ship/wire_material.fx	</fx>
+	<collisionFlags>	0	</collisionFlags>
+	<property>	diffuseMap
+		<Texture>	PnFMods/ModsSDK.zip/JSB910_Gold_Togasa/ship/JSB304_Togasa_1944_a.dds	</Texture>
+	</property>
+	<property>	metallicGlossMap
+		<Texture>	PnFMods/ModsSDK.zip/JSB910_Gold_Togasa/ship/default_wires_mg.dds	</Texture>
+	</property>
+</JSB304_Togasa_1944_wire.mfm>

@@ -1,0 +1,2343 @@
+<JSA303_Akagi_1941_MidBack.skel_ext>
+	<exported>	true	</exported>
+	<node>
+		<identifier>	MP_CM013_Fire_Hose_Rack_2	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.9992 0.0000 -0.0408 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0408 0.0000 -0.9992 0.0000	</row2>
+			<row3>	0.9594 0.6083 -0.3608 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM013_Fire_Hose_Rack_2.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.9992 0.0000 -0.0408 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0408 0.0000 -0.9992 0.0000	</row2>
+			<row3>	0.9495 0.5632 -1.9514 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM013_Fire_Hose_Rack_2.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9999 0.0000 -0.0122 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0122 0.0000 0.9999 0.0000	</row2>
+			<row3>	-0.7054 1.0304 -0.6752 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM013_Fire_Hose_Rack_2.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9999 0.0000 -0.0122 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0122 0.0000 0.9999 0.0000	</row2>
+			<row3>	-0.9690 0.5912 -0.9246 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM013_Fire_Hose_Rack_2.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0056 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 -0.0056 0.0000	</row2>
+			<row3>	0.7466 1.0149 -0.5750 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM013_Fire_Hose_Rack_2.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.9992 0.0000 -0.0408 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0408 0.0000 -0.9992 0.0000	</row2>
+			<row3>	0.7427 0.9898 -2.5027 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM013_Fire_Hose_Rack_2.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9999 0.0000 -0.0122 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0122 0.0000 0.9999 0.0000	</row2>
+			<row3>	-0.3543 1.0057 -2.1736 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.9991 1.5432 0.2758 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	0.7494 1.0296 -2.4693 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+			<row3>	-1.0054 1.5136 0.7716 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.6338 1.0252 -1.3132 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.1581 0.0000 -0.9874 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.9874 0.0000 0.1581 0.0000	</row2>
+			<row3>	-0.9527 0.6536 -0.1694 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.6094 0.0000 0.7928 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.7928 0.0000 0.6094 0.0000	</row2>
+			<row3>	-1.1287 1.8871 0.6697 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.3596 1.0370 -2.1393 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.007	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.5138 1.0273 -2.9944 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.008	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0309 0.0000 -0.9995 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.9995 0.0000 0.0309 0.0000	</row2>
+			<row3>	-0.9649 0.6330 -1.8237 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.009	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	0.8012 1.0464 -0.5804 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.010	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	0.9616 0.6126 -1.1951 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.011	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.9991 1.7611 0.2798 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.012	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0321 0.0000 0.9995 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.9995 0.0000 0.0321 0.0000	</row2>
+			<row3>	0.9447 0.7239 -2.7874 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM029_Emergency_Box.013	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.7965 1.0771 -0.2526 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM030_Swab_Rack_2	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.9966 0.0000 -0.0828 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0828 0.0000 -0.9966 0.0000	</row2>
+			<row3>	0.7784 0.9401 -1.6236 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM051_Fire_Fighting_Gear	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.9970 0.0000 0.0775 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.0775 0.0000 -0.9970 0.0000	</row2>
+			<row3>	-0.7041 0.9877 -0.6750 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM051_Fire_Fighting_Gear.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0469 0.0000 -0.9989 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.9989 0.0000 0.0469 0.0000	</row2>
+			<row3>	0.7481 0.9673 -0.5735 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM051_Fire_Fighting_Gear.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.9970 0.0000 0.0775 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.0775 0.0000 -0.9970 0.0000	</row2>
+			<row3>	-0.3530 0.9613 -2.1677 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM051_Fire_Fighting_Gear.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9978 0.0000 -0.0668 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0668 0.0000 0.9978 0.0000	</row2>
+			<row3>	0.9611 0.5593 -0.3606 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM051_Fire_Fighting_Gear.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.9970 0.0000 0.0775 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.0775 0.0000 -0.9970 0.0000	</row2>
+			<row3>	-0.9677 0.5450 -0.9157 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM051_Fire_Fighting_Gear.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9978 0.0000 -0.0668 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0668 0.0000 0.9978 0.0000	</row2>
+			<row3>	0.7442 0.9440 -2.5049 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM051_Fire_Fighting_Gear.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9978 0.0000 -0.0668 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0668 0.0000 0.9978 0.0000	</row2>
+			<row3>	0.9509 0.5151 -1.9501 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM056_Ships_bell	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.5696 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.5696 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 0.5696 0.0000	</row2>
+			<row3>	-0.9096 1.4576 0.8760 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM060_Flag_Box	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.7876 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.7876 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 0.7876 0.0000	</row2>
+			<row3>	-0.9830 1.3532 -0.3030 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM060_Flag_Box.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.7258 0.0000	</row0>
+			<row1>	0.0000 0.7258 0.0000 0.0000	</row1>
+			<row2>	0.7258 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.0408 1.3554 -0.2614 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_CM060_Flag_Box.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 0.7258 0.0000	</row0>
+			<row1>	0.0000 0.7258 0.0000 0.0000	</row1>
+			<row2>	-0.7258 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.9257 1.3554 -0.2614 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM010_Deck_Lamp	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+			<row3>	-0.8986 1.8822 0.3413 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM011_Day_Light	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+			<row3>	-1.2239 1.7112 0.4869 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM011_Day_Light.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.7153 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.7153 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -0.7153 0.0000	</row2>
+			<row3>	-1.0048 2.0992 0.1563 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM030_Wind_Direction	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-1.2301 2.2206 -0.0645 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM031_Wind_Intensity	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+			<row3>	-1.0187 2.3389 -0.0555 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM059_Deck_Hatch_8	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.7567 0.0000 -0.6537 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.6537 0.0000 0.7567 0.0000	</row2>
+			<row3>	-0.8910 1.8470 0.6329 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM059_Deck_Hatch_8.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-1.0136 1.3354 0.8592 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	0.9394 1.2824 -2.8544 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	0.9436 1.3210 -0.3420 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	0.9393 1.2949 -2.1095 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	0.8942 1.3097 -1.0964 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1483 1.2949 -2.1095 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1006 1.2824 -2.8544 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0230 0.0000 0.9997 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.9997 0.0000 -0.0230 0.0000	</row2>
+			<row3>	-1.2070 1.3312 0.6569 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.007	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1490 1.3097 -1.0964 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.008	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0015 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 -0.0015 0.0000	</row2>
+			<row3>	0.9400 1.3312 0.6569 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.009	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0110 0.0000 -0.9999 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.9999 0.0000 -0.0110 0.0000	</row2>
+			<row3>	0.9399 1.3006 -1.7078 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.010	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0027 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 -0.0027 0.0000	</row2>
+			<row3>	0.8957 1.3264 0.1005 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.011	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0230 0.0000 0.9997 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.9997 0.0000 -0.0230 0.0000	</row2>
+			<row3>	-1.1953 1.3264 0.1005 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.012	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1035 1.3210 -0.3308 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM099_Signal_Lamp_1.013	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1016 1.3006 -1.7078 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM100_Bench	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.7000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.7000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 0.7000 0.0000	</row2>
+			<row3>	0.9558 1.2299 -0.6336 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM100_Bench.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.7000 0.0000 0.0075 0.0000	</row0>
+			<row1>	0.0000 0.7000 0.0000 0.0000	</row1>
+			<row2>	-0.0075 0.0000 0.7000 0.0000	</row2>
+			<row3>	-1.1528 1.2317 -0.9302 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM100_Bench.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.7000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.7000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 0.7000 0.0000	</row2>
+			<row3>	0.9421 1.2579 0.5828 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM100_Bench.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.7000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.7000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 0.7000 0.0000	</row2>
+			<row3>	0.9548 1.2069 -2.4742 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM100_Bench.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.6999 0.0000 0.0113 0.0000	</row0>
+			<row1>	0.0000 0.7000 0.0000 0.0000	</row1>
+			<row2>	-0.0113 0.0000 0.6999 0.0000	</row2>
+			<row3>	-1.1506 1.2158 -2.0292 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.8019 0.0000 0.5975 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	-0.6591 0.0000 -0.8846 0.0000	</row2>
+			<row3>	-1.0852 1.8668 0.7386 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	-1.1611 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.0144 1.7183 0.7669 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9135 0.0000 -0.0004 0.0000	</row0>
+			<row1>	0.0000 0.8618 0.0000 0.0000	</row1>
+			<row2>	0.0004 0.0000 1.0077 0.0000	</row2>
+			<row3>	-0.8894 1.4934 0.1833 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.1031 0.0000	</row2>
+			<row3>	-0.8626 1.7183 0.6147 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.7918 0.0000 0.6107 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	-0.7091 0.0000 0.9194 0.0000	</row2>
+			<row3>	-0.9233 1.6211 0.7317 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.8019 0.0000 0.5975 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	-0.6591 0.0000 -0.8846 0.0000	</row2>
+			<row3>	-1.0852 1.7183 0.7386 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 -0.0047 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	0.0052 0.0000 -1.1031 0.0000	</row2>
+			<row3>	-1.1216 1.6223 0.6519 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.007	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.8006 0.0000 0.5993 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	-0.6610 0.0000 -0.8831 0.0000	</row2>
+			<row3>	-1.1355 1.8668 0.6723 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.008	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9135 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.8618 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0077 0.0000	</row2>
+			<row3>	-0.8626 1.8713 0.5384 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.009	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9135 0.0000 0.0119 0.0000	</row0>
+			<row1>	0.0000 0.8618 0.0000 0.0000	</row1>
+			<row2>	-0.0132 0.0000 1.0076 0.0000	</row2>
+			<row3>	-0.8902 1.4934 0.2634 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.010	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.1031 0.0000	</row2>
+			<row3>	-0.8927 1.6279 0.6147 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.011	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.8019 0.0000 0.5975 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	-0.6591 0.0000 -0.8846 0.0000	</row2>
+			<row3>	-1.0852 1.6211 0.7386 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.012	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	-1.1611 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.0157 1.8668 0.7669 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.013	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9135 0.0000 -0.0057 0.0000	</row0>
+			<row1>	0.0000 0.8618 0.0000 0.0000	</row1>
+			<row2>	0.0063 0.0000 1.0077 0.0000	</row2>
+			<row3>	-0.8898 1.4934 0.1035 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.014	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.1031 0.0000	</row2>
+			<row3>	-1.1521 1.8668 0.5971 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.015	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.1031 0.0000	</row2>
+			<row3>	-1.1521 1.7183 0.5971 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.016	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.7918 0.0000 0.6107 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	-0.7091 0.0000 0.9194 0.0000	</row2>
+			<row3>	-0.9233 1.7183 0.7317 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM128_Bag_1.017	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.8259 0.0000 0.5639 0.0000	</row0>
+			<row1>	0.0000 0.9873 0.0000 0.0000	</row1>
+			<row2>	-0.6220 0.0000 -0.9110 0.0000	</row2>
+			<row3>	-1.1355 1.7183 0.6723 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM129_Bag_2	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.8528 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.8526 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -0.7815 0.0000	</row2>
+			<row3>	-0.8537 1.8615 0.6762 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM129_Bag_2.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.6875 0.0000 -0.7262 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.7057 0.0000 0.6681 0.0000	</row2>
+			<row3>	-1.1484 1.4850 0.2763 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM129_Bag_2.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0530 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.0000 -1.0527 0.0000	</row1>
+			<row2>	0.0000 -1.0004 0.0000 0.0000	</row2>
+			<row3>	-0.8626 1.8717 0.4023 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM129_Bag_2.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.8360 0.0000	</row0>
+			<row1>	0.0000 0.8476 0.0000 0.0000	</row1>
+			<row2>	0.8190 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.9351 1.8612 0.7670 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM129_Bag_2.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9999 0.0000 0.0146 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.0161 0.0000 1.0989 0.0000	</row2>
+			<row3>	-1.1731 1.4998 0.2051 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM129_Bag_2.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.8528 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.8526 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -0.7511 0.0000	</row2>
+			<row3>	-0.8537 1.8615 0.6112 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM129_Bag_2.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.9281 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.0755 1.4850 0.0180 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM129_Bag_2.007	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9999 0.0000 0.0146 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.0153 0.0000 1.0471 0.0000	</row2>
+			<row3>	-1.1718 1.4850 0.1127 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM129_Bag_2.008	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.6606 0.0000 -0.5394 0.0000	</row0>
+			<row1>	0.0000 0.8526 0.0000 0.0000	</row1>
+			<row2>	0.5588 0.0000 -0.6843 0.0000	</row2>
+			<row3>	-0.8795 1.8610 0.7361 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM129_Bag_2.009	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.8911 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.9984 1.5013 0.0180 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM130_Bag_3	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0604 0.0000 0.9982 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.9982 0.0000 -0.0604 0.0000	</row2>
+			<row3>	-1.1538 1.5110 0.0305 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM130_Bag_3.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9938 0.0000 -0.1109 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.1109 0.0000 0.9938 0.0000	</row2>
+			<row3>	-1.2180 1.5887 0.4607 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM130_Bag_3.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0604 0.0000 0.9982 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.9982 0.0000 -0.0604 0.0000	</row2>
+			<row3>	-1.2190 1.5887 0.3870 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM130_Bag_3.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0604 0.0000 0.9982 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.9982 0.0000 -0.0604 0.0000	</row2>
+			<row3>	-1.1538 1.4789 0.0305 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.8064 0.0000 0.6219 0.0000	</row0>
+			<row1>	0.0000 0.9705 0.0000 0.0000	</row1>
+			<row2>	-0.6219 0.0000 0.8064 0.0000	</row2>
+			<row3>	-0.8910 1.6211 0.6882 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.1513 0.0000	</row0>
+			<row1>	0.0000 1.0169 0.0000 0.0000	</row1>
+			<row2>	-1.1513 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.0132 1.5911 0.7669 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.2072 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0253 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.2072 0.0000	</row2>
+			<row3>	-1.1207 1.6310 0.5990 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9437 0.0000 -0.1159 0.0000	</row0>
+			<row1>	0.0000 0.8531 0.0000 0.0000	</row1>
+			<row2>	0.1159 0.0000 0.9437 0.0000	</row2>
+			<row3>	-0.8901 1.4934 0.0561 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0835 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0083 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0835 0.0000	</row2>
+			<row3>	-0.8626 1.7183 0.5289 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.9162 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.0000 -0.9250 0.0000	</row1>
+			<row2>	0.0000 -0.9162 0.0000 0.0000	</row2>
+			<row3>	-1.1718 1.5174 0.1127 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0835 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0083 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0835 0.0000	</row2>
+			<row3>	-1.1207 1.6308 0.5457 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.007	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.1513 0.0000	</row0>
+			<row1>	0.0000 1.0169 0.0000 0.0000	</row1>
+			<row2>	-1.1513 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.9582 1.6211 0.7669 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.008	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0835 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0083 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0835 0.0000	</row2>
+			<row3>	-1.1521 1.8668 0.5289 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.009	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 -0.0003 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0003 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.8920 1.6211 0.6805 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.010	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0835 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0083 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0835 0.0000	</row2>
+			<row3>	-0.8626 1.7183 0.5627 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.011	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.1513 0.0000	</row0>
+			<row1>	0.0000 1.0169 0.0000 0.0000	</row1>
+			<row2>	-1.1513 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.9764 1.6211 0.7669 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.012	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.8972 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.8626 1.8690 0.4738 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.013	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.9950 0.0000 0.6836 0.0000	</row0>
+			<row1>	0.0000 1.0253 0.0000 0.0000	</row1>
+			<row2>	-0.6836 0.0000 -0.9950 0.0000	</row2>
+			<row3>	-1.1156 1.6215 0.6980 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.014	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.8972 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.8626 1.8721 0.4580 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.015	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.8972 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.8626 1.8713 0.4900 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.016	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0683 0.0000 0.0061 0.0000	</row0>
+			<row1>	0.0000 0.9444 0.0000 0.0000	</row1>
+			<row2>	-0.0061 0.0000 1.0683 0.0000	</row2>
+			<row3>	-0.8926 1.6264 0.6650 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.017	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9175 0.0000 0.7077 0.0000	</row0>
+			<row1>	0.0000 0.9949 0.0000 0.0000	</row1>
+			<row2>	-0.7077 0.0000 0.9175 0.0000	</row2>
+			<row3>	-0.8895 1.7183 0.6879 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.018	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0835 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0083 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0835 0.0000	</row2>
+			<row3>	-1.1207 1.6279 0.5805 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.019	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.7918 0.0000 0.6107 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.6107 0.0000 0.7918 0.0000	</row2>
+			<row3>	-0.8788 1.7183 0.6740 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.020	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.1513 0.0000	</row0>
+			<row1>	0.0000 1.0169 0.0000 0.0000	</row1>
+			<row2>	-1.1513 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.9950 1.6211 0.7669 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.021	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.1513 0.0000	</row0>
+			<row1>	0.0000 1.0169 0.0000 0.0000	</row1>
+			<row2>	-1.1513 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.9582 1.7183 0.7669 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.022	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.7461 0.0000 -0.5895 0.0000	</row0>
+			<row1>	0.0000 0.8531 0.0000 0.0000	</row1>
+			<row2>	0.5895 0.0000 0.7461 0.0000	</row2>
+			<row3>	-0.8968 1.4934 0.0303 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.023	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.6476 0.0000 0.6481 0.0000	</row0>
+			<row1>	-0.6215 0.0000 -0.6210 0.0000	</row1>
+			<row2>	0.0000 -0.9162 0.0000 0.0000	</row2>
+			<row3>	-1.1502 1.5177 0.2767 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.024	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9437 0.0000 -0.1159 0.0000	</row0>
+			<row1>	0.0000 0.8531 0.0000 0.0000	</row1>
+			<row2>	0.1159 0.0000 0.9437 0.0000	</row2>
+			<row3>	-0.8919 1.4934 0.0405 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.025	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.9162 0.0000	</row0>
+			<row1>	0.8057 0.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 -0.9162 0.0000 0.0000	</row2>
+			<row3>	-1.0752 1.5174 0.0177 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.026	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.4647 0.0000 -0.8295 0.0000	</row0>
+			<row1>	0.0000 0.8531 0.0000 0.0000	</row1>
+			<row2>	0.8295 0.0000 0.4647 0.0000	</row2>
+			<row3>	-0.9065 1.4934 0.0222 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.027	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.1513 0.0000	</row0>
+			<row1>	0.0000 1.0169 0.0000 0.0000	</row1>
+			<row2>	-1.1513 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.0312 1.6211 0.7669 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.028	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0835 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0083 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0835 0.0000	</row2>
+			<row3>	-1.1521 1.7183 0.5457 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.029	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.9162 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 0.0000 -0.9555 0.0000	</row1>
+			<row2>	0.0000 -0.9162 0.0000 0.0000	</row2>
+			<row3>	-1.1718 1.4710 0.2036 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.030	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0835 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0083 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0835 0.0000	</row2>
+			<row3>	-0.8626 1.7183 0.5457 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.031	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0835 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0083 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0835 0.0000	</row2>
+			<row3>	-1.1207 1.6266 0.5630 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.032	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0835 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0083 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0835 0.0000	</row2>
+			<row3>	-1.1521 1.7183 0.5289 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.033	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.8459 0.0000 0.6524 0.0000	</row0>
+			<row1>	0.0000 0.9923 0.0000 0.0000	</row1>
+			<row2>	-0.6524 0.0000 0.8459 0.0000	</row2>
+			<row3>	-0.8688 1.7183 0.6610 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.034	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0835 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0083 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0835 0.0000	</row2>
+			<row3>	-0.8927 1.6279 0.5627 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.035	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0835 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0083 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0835 0.0000	</row2>
+			<row3>	-1.1521 1.8668 0.5457 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.036	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.9521 0.0000	</row0>
+			<row1>	0.7908 0.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 -0.9521 0.0000 0.0000	</row2>
+			<row3>	-0.9972 1.4717 0.0177 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM131_Bag_4.037	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.1513 0.0000	</row0>
+			<row1>	0.0000 1.0169 0.0000 0.0000	</row1>
+			<row2>	-1.1513 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.0494 1.6211 0.7669 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM172_Binoculars_Bridge	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.8914 1.8466 0.4516 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM172_Binoculars_Bridge.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1155 1.8466 0.5970 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM172_Binoculars_Bridge.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.9296 1.8788 0.5788 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM172_Binoculars_Bridge.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1155 1.8466 0.4516 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM172_Binoculars_Bridge.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+			<row3>	-1.1201 1.7010 0.2217 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM172_Binoculars_Bridge.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-1.1280 1.7022 0.6391 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM172_Binoculars_Bridge.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+			<row3>	-0.8967 1.7010 0.2217 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM172_Binoculars_Bridge.007	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.8914 1.8466 0.5332 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM172_Binoculars_Bridge.008	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.8981 1.7022 0.6391 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM176_Compass_repeater	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.6183 0.0000 0.7859 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.7859 0.0000 -0.6183 0.0000	</row2>
+			<row3>	-0.9436 1.7614 0.7539 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM176_Compass_repeater.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.6183 0.0000 -0.7859 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.7859 0.0000 -0.6183 0.0000	</row2>
+			<row3>	-1.0724 1.7614 0.7514 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM183_Table	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-1.0048 1.7015 0.4829 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM189_Compass_Binnacle	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-1.0068 1.7019 0.7110 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM2000_Binocular_12cm_Type_5	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.9941 1.8471 0.6250 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM2000_Binocular_12cm_Type_5.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-1.0764 1.4645 0.8592 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM2000_Binocular_12cm_Type_5.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.9502 1.4645 0.8592 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM2000_Binocular_12cm_Type_5.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+			<row3>	-1.1294 1.4645 0.0584 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM2000_Binocular_12cm_Type_5.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+			<row3>	-1.0226 1.4645 0.0584 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM2026_Signal_Lamp_60cm	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.8975 1.8478 0.7013 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM2045_Searchlight_60cm	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1961 1.5786 0.4235 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.3037 0.0000 0.9528 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.9528 0.0000 -0.3037 0.0000	</row2>
+			<row3>	-0.9239 1.8948 0.3818 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+			<row3>	-0.9731 1.3980 0.7661 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.6666 1.0364 -1.2687 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.8927 1.3920 0.2865 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0028 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 -0.0028 0.0000	</row2>
+			<row3>	0.9546 0.5867 -1.6750 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-1.0482 1.5412 0.2823 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.5082 1.0331 -2.9316 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.007	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0028 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 -0.0028 0.0000	</row2>
+			<row3>	0.7086 1.0395 -0.6807 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.008	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.6451 1.0371 -0.5234 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.009	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0431 0.0000 0.9991 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.9991 0.0000 0.0431 0.0000	</row2>
+			<row3>	0.9326 0.7343 -2.9793 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.010	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+			<row3>	-1.0479 1.5239 0.7661 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.011	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0028 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 -0.0028 0.0000	</row2>
+			<row3>	0.7432 1.0202 -2.1941 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.012	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0089 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0089 0.0000	</row2>
+			<row3>	-0.9590 0.6343 -1.8955 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.013	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.1680 0.0000 -0.9858 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.9858 0.0000 0.1680 0.0000	</row2>
+			<row3>	-0.9578 0.6375 -0.1141 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM271_Telephone.014	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	-0.7093 1.0361 -1.9528 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM368_Life_Buoy	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0008 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 -0.0008 0.0000	</row2>
+			<row3>	0.8414 1.0163 -0.8401 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM368_Life_Buoy.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0030 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0030 0.0000	</row2>
+			<row3>	-1.1128 0.6119 -0.0314 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM368_Life_Buoy.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0030 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0030 0.0000	</row2>
+			<row3>	1.1121 0.6058 -0.2225 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM368_Life_Buoy.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0659 0.0000 0.9978 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.9978 0.0000 0.0659 0.0000	</row2>
+			<row3>	1.0935 0.5698 -1.9994 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM368_Life_Buoy.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0659 0.0000 -0.9978 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.9978 0.0000 0.0659 0.0000	</row2>
+			<row3>	-1.0944 0.5698 -2.0040 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM368_Life_Buoy.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0248 0.0000 0.9997 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.9997 0.0000 0.0248 0.0000	</row2>
+			<row3>	0.9487 1.0001 -2.4008 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM368_Life_Buoy.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0246 0.0000 -0.9997 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.9997 0.0000 0.0246 0.0000	</row2>
+			<row3>	-1.1658 1.4043 0.4635 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM368_Life_Buoy.007	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0066 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 -0.0066 0.0000	</row2>
+			<row3>	-0.8382 1.0144 -1.7882 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM433_Ammobox_for_LM	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.8797 0.9599 -1.1602 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	MP_JM433_Ammobox_for_LM.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.7404 0.9543 -1.4918 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS011_YHWL_M_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.2085 0.0065 0.0320 0.0000	</row0>
+			<row1>	-0.0066 1.2089 0.0032 0.0000	</row1>
+			<row2>	-0.0320 -0.0033 1.2085 0.0000	</row2>
+			<row3>	-1.0006 0.0037 -2.4525 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS011_YHWL_M_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.2086 0.0000 -0.0295 0.0000	</row0>
+			<row1>	0.0000 1.2089 0.0001 0.0000	</row1>
+			<row2>	0.0295 -0.0001 1.2086 0.0000	</row2>
+			<row3>	-1.0325 0.0007 0.5554 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS011_YHWL_M_1.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.2087 0.0065 0.0226 0.0000	</row0>
+			<row1>	-0.0066 1.2089 0.0032 0.0000	</row1>
+			<row2>	-0.0226 -0.0033 1.2087 0.0000	</row2>
+			<row3>	-1.0290 0.0009 -1.4526 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS011_YHWL_M_1.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.2089 0.0000 0.0041 0.0000	</row0>
+			<row1>	0.0000 1.2089 0.0001 0.0000	</row1>
+			<row2>	-0.0041 -0.0001 1.2089 0.0000	</row2>
+			<row3>	-1.0426 0.0008 -0.4512 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS012_YHWR_M_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.2089 0.0000 -0.0041 0.0000	</row0>
+			<row1>	0.0000 1.2089 0.0001 0.0000	</row1>
+			<row2>	0.0041 -0.0001 1.2089 0.0000	</row2>
+			<row3>	1.0426 0.0008 -0.4512 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS012_YHWR_M_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.2087 -0.0065 -0.0226 0.0000	</row0>
+			<row1>	0.0066 1.2089 0.0032 0.0000	</row1>
+			<row2>	0.0226 -0.0033 1.2087 0.0000	</row2>
+			<row3>	1.0290 0.0009 -1.4526 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS012_YHWR_M_1.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.2086 0.0000 0.0295 0.0000	</row0>
+			<row1>	0.0000 1.2089 0.0001 0.0000	</row1>
+			<row2>	-0.0295 -0.0001 1.2086 0.0000	</row2>
+			<row3>	1.0325 0.0007 0.5554 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS012_YHWR_M_1.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.2085 -0.0065 -0.0320 0.0000	</row0>
+			<row1>	0.0066 1.2089 0.0032 0.0000	</row1>
+			<row2>	0.0320 -0.0033 1.2085 0.0000	</row2>
+			<row3>	1.0006 0.0037 -2.4525 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS021_YHUC_S_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.2701 1.6439 0.0000 0.0000	</row0>
+			<row1>	-1.6439 -0.2701 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.6659 0.0000	</row2>
+			<row3>	-1.0543 -0.3328 -0.4574 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS021_YHUC_S_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.2699 1.6439 -0.0114 0.0000	</row0>
+			<row1>	-1.6424 -0.2701 -0.0696 0.0000	</row1>
+			<row2>	-0.0705 0.0000 1.6644 0.0000	</row2>
+			<row3>	-1.0361 -0.3328 -1.5488 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS021_YHUC_S_1.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.2699 -1.6439 0.0114 0.0000	</row0>
+			<row1>	1.6424 -0.2701 -0.0696 0.0000	</row1>
+			<row2>	0.0705 0.0000 1.6644 0.0000	</row2>
+			<row3>	1.0361 -0.3328 -1.5488 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS021_YHUC_S_1.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.3198 1.6349 -0.0037 0.0000	</row0>
+			<row1>	-1.6321 -0.3195 -0.0979 0.0000	</row1>
+			<row2>	-0.0968 -0.0152 1.6630 0.0000	</row2>
+			<row3>	-0.9913 -0.3328 -2.6065 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS021_YHUC_S_1.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.2522 -1.6466 -0.0196 0.0000	</row0>
+			<row1>	1.6462 -0.2526 0.0384 0.0000	</row1>
+			<row2>	-0.0410 -0.0136 1.6653 0.0000	</row2>
+			<row3>	1.0382 -0.3328 0.6930 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS021_YHUC_S_1.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.2701 -1.6439 0.0000 0.0000	</row0>
+			<row1>	1.6439 -0.2701 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.6659 0.0000	</row2>
+			<row3>	1.0543 -0.3328 -0.4574 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS021_YHUC_S_1.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.2522 1.6466 0.0196 0.0000	</row0>
+			<row1>	-1.6462 -0.2526 0.0384 0.0000	</row1>
+			<row2>	0.0410 -0.0136 1.6653 0.0000	</row2>
+			<row3>	-1.0382 -0.3328 0.6930 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS021_YHUC_S_1.007	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.3198 -1.6349 0.0037 0.0000	</row0>
+			<row1>	1.6321 -0.3195 -0.0979 0.0000	</row1>
+			<row2>	0.0968 -0.0152 1.6630 0.0000	</row2>
+			<row3>	0.9913 -0.3328 -2.6065 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS040_YHCC_M_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.3187 0.0000	</row0>
+			<row1>	0.0000 1.3187 0.0000 0.0000	</row1>
+			<row2>	1.3187 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.8741 1.5467 0.4072 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS040_YHCC_M_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -1.3187 0.0000	</row0>
+			<row1>	0.0000 1.3187 0.0000 0.0000	</row1>
+			<row2>	1.3187 0.0000 0.0000 0.0000	</row2>
+			<row3>	-0.8741 1.5467 0.5957 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS040_YHCC_M_1.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.3187 0.0000	</row0>
+			<row1>	0.0000 1.3187 0.0000 0.0000	</row1>
+			<row2>	-1.3187 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1387 1.4246 0.5285 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS040_YHCC_M_1.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 1.3187 0.0000	</row0>
+			<row1>	0.0000 1.3187 0.0000 0.0000	</row1>
+			<row2>	-1.3187 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1341 1.5453 0.5865 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS050_YHDC_M_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0357 -0.0104 -0.5468 0.0000	</row0>
+			<row1>	0.0000 0.5480 -0.0105 0.0000	</row1>
+			<row2>	0.5469 0.0007 0.0357 0.0000	</row2>
+			<row3>	-0.9333 0.3200 -3.1103 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS050_YHDC_M_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0146 0.0141 0.7393 0.0000	</row0>
+			<row1>	0.0000 0.7395 -0.0141 0.0000	</row1>
+			<row2>	-0.7395 0.0003 0.0146 0.0000	</row2>
+			<row3>	0.9550 0.5056 -1.7688 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS050_YHDC_M_1.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0357 0.0104 0.5468 0.0000	</row0>
+			<row1>	0.0000 0.5480 -0.0105 0.0000	</row1>
+			<row2>	-0.5469 0.0007 0.0357 0.0000	</row2>
+			<row3>	0.9333 0.3200 -3.1103 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS050_YHDC_M_1.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0095 -0.0105 -0.5479 0.0000	</row0>
+			<row1>	0.0000 0.5480 -0.0105 0.0000	</row1>
+			<row2>	0.5480 -0.0002 -0.0095 0.0000	</row2>
+			<row3>	-0.9630 0.5146 -1.2364 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS072_YHHC_M_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.4533 0.0000	</row0>
+			<row1>	0.0000 0.4533 0.0000 0.0000	</row1>
+			<row2>	0.4533 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 0.8668 0.5826 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS072_YHHC_M_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.0937 0.2976 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS072_YHHC_M_1.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.2601 0.6733 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS072_YHHC_M_1.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 0.2286 0.0000	</row0>
+			<row1>	0.0000 0.2286 0.0000 0.0000	</row1>
+			<row2>	-0.2286 0.0000 0.0000 0.0000	</row2>
+			<row3>	1.1120 0.6684 0.8208 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS072_YHHC_M_1.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.2601 0.5082 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS072_YHHC_M_1.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.1164 0.0017 -0.2884 0.0000	</row0>
+			<row1>	0.0020 0.3110 0.0027 0.0000	</row1>
+			<row2>	0.2884 -0.0029 0.1164 0.0000	</row2>
+			<row3>	-1.1015 1.2600 0.0943 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS072_YHHC_M_1.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.0961 0.4958 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS072_YHHC_M_1.007	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.4533 0.0000	</row0>
+			<row1>	0.0000 0.4533 0.0000 0.0000	</row1>
+			<row2>	0.4533 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 0.6247 0.4908 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS072_YHHC_M_1.008	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.0961 0.6729 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS072_YHHC_M_1.009	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.1164 0.0017 -0.2884 0.0000	</row0>
+			<row1>	0.0020 0.3110 0.0027 0.0000	</row1>
+			<row2>	0.2884 -0.0029 0.1164 0.0000	</row2>
+			<row3>	-1.1016 1.0934 0.0933 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS072_YHHC_M_1.010	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.2601 0.2978 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS073_YHHC_M_2	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.4533 0.0000	</row0>
+			<row1>	0.0000 0.4533 0.0000 0.0000	</row1>
+			<row2>	0.4533 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 0.6247 0.2159 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS073_YHHC_M_2.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.4533 0.0000	</row0>
+			<row1>	0.0000 0.4533 0.0000 0.0000	</row1>
+			<row2>	0.4533 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 0.6247 0.6595 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS073_YHHC_M_2.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.0961 0.5826 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS073_YHHC_M_2.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.0931 0.2171 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS073_YHHC_M_2.004	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.2601 0.3803 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS073_YHHC_M_2.005	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.2601 0.5896 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS073_YHHC_M_2.006	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.0923 0.3853 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS073_YHHC_M_2.007	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0000 0.0000 -0.3110 0.0000	</row0>
+			<row1>	0.0000 0.3110 0.0000 0.0000	</row1>
+			<row2>	0.3110 0.0000 0.0000 0.0000	</row2>
+			<row3>	-1.1138 1.2601 0.2165 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS080_YHSL_M_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.5509 0.1473 0.0066 0.0000	</row0>
+			<row1>	-0.1468 0.5504 -0.0268 0.0000	</row1>
+			<row2>	-0.0133 0.0242 0.5696 0.0000	</row2>
+			<row3>	-1.0583 0.3422 -0.3806 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS081_YHSR_M_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.5509 -0.1473 -0.0066 0.0000	</row0>
+			<row1>	0.1468 0.5504 -0.0268 0.0000	</row1>
+			<row2>	0.0133 0.0242 0.5696 0.0000	</row2>
+			<row3>	1.0792 0.4074 -0.3180 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS082_YHSC_M_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0416 -0.0307 -1.2295 0.0000	</row0>
+			<row1>	-0.3899 1.1671 -0.0160 0.0000	</row1>
+			<row2>	1.1665 0.3890 -0.0491 0.0000	</row2>
+			<row3>	-1.0701 0.3797 -1.5947 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS082_YHSC_M_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0416 0.0307 1.2295 0.0000	</row0>
+			<row1>	0.3899 1.1671 -0.0160 0.0000	</row1>
+			<row2>	-1.1665 0.3890 -0.0491 0.0000	</row2>
+			<row3>	1.0701 0.3797 -1.5947 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS083_YHSC_L_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0030 -0.0084 -0.6225 0.0000	</row0>
+			<row1>	-0.2109 0.5857 -0.0090 0.0000	</row1>
+			<row2>	0.5858 0.2110 0.0000 0.0000	</row2>
+			<row3>	-1.0340 0.3015 -2.3100 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS083_YHSC_L_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0072 0.0085 0.7868 0.0000	</row0>
+			<row1>	0.2088 0.7587 -0.0063 0.0000	</row1>
+			<row2>	-0.7587 0.2087 -0.0092 0.0000	</row2>
+			<row3>	1.0889 0.5242 0.3874 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS083_YHSC_L_1.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	-0.0072 -0.0085 -0.7868 0.0000	</row0>
+			<row1>	-0.2088 0.7587 -0.0063 0.0000	</row1>
+			<row2>	0.7587 0.2087 -0.0092 0.0000	</row2>
+			<row3>	-1.0889 0.5242 0.3874 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS083_YHSC_L_1.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0030 0.0084 0.6225 0.0000	</row0>
+			<row1>	0.2109 0.5857 -0.0090 0.0000	</row1>
+			<row2>	-0.5858 0.2110 0.0000 0.0000	</row2>
+			<row3>	1.0340 0.3015 -2.3100 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS084_YHSC_L_2	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0157 -0.0039 -0.6224 0.0000	</row0>
+			<row1>	-0.2220 0.5816 -0.0092 0.0000	</row1>
+			<row2>	0.5815 0.2221 0.0133 0.0000	</row2>
+			<row3>	-1.0255 0.2977 -2.7573 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS084_YHSC_L_2.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0157 0.0039 0.6224 0.0000	</row0>
+			<row1>	0.2220 0.5816 -0.0092 0.0000	</row1>
+			<row2>	-0.5815 0.2221 0.0133 0.0000	</row2>
+			<row3>	1.0255 0.2977 -2.7573 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS085_YHSC_S_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0016 0.0076 0.3520 0.0000	</row0>
+			<row1>	0.0768 0.3435 -0.0078 0.0000	</row1>
+			<row2>	-0.3436 0.0768 -0.0001 0.0000	</row2>
+			<row3>	1.1089 0.5094 -0.8648 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS095_YHZC_M_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0244 -0.0090 -0.6959 0.0000	</row0>
+			<row1>	0.0004 0.6963 -0.0090 0.0000	</row1>
+			<row2>	0.6959 -0.0001 0.0244 0.0000	</row2>
+			<row3>	-1.0351 0.7207 -2.9258 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS095_YHZC_M_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0225 0.0000 0.6960 0.0000	</row0>
+			<row1>	0.0000 0.6964 0.0000 0.0000	</row1>
+			<row2>	-0.6960 0.0000 0.0225 0.0000	</row2>
+			<row3>	1.0325 0.7091 -2.4966 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS096_YHZC_S_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0005 -0.0084 -0.6558 0.0000	</row0>
+			<row1>	0.0004 0.6558 -0.0084 0.0000	</row1>
+			<row2>	0.6558 -0.0004 0.0005 0.0000	</row2>
+			<row3>	-0.8078 0.9972 -3.0604 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS096_YHZC_S_1.001	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0225 0.0090 0.6959 0.0000	</row0>
+			<row1>	0.0000 0.6963 -0.0090 0.0000	</row1>
+			<row2>	-0.6960 0.0003 0.0225 0.0000	</row2>
+			<row3>	0.9395 1.0030 -2.5552 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS096_YHZC_S_1.002	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0225 0.0000 0.6960 0.0000	</row0>
+			<row1>	0.0000 0.6964 0.0000 0.0000	</row1>
+			<row2>	-0.6960 0.0000 0.0225 0.0000	</row2>
+			<row3>	1.0190 0.7091 -2.9152 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	SP_YMS096_YHZC_S_1.003	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.0225 0.0090 0.6959 0.0000	</row0>
+			<row1>	0.0000 0.6963 -0.0090 0.0000	</row1>
+			<row2>	-0.6960 0.0003 0.0225 0.0000	</row2>
+			<row3>	0.9493 1.0070 -2.2510 1.0000	</row3>
+		</transform>
+	</node>
+</JSA303_Akagi_1941_MidBack.skel_ext>

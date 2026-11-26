@@ -1,0 +1,153 @@
+(def constant HEADER_WINDOW_HEIGHT 55)
+
+(def constant DAILY_REWARD_CARD_ANIMATION 0.07)
+(def constant DAILY_REWARD_CARD_BG_DEFAULT 0x10000000)
+(def constant DAILY_REWARD_CARD_BG_HOVERED 0x10FFFFFF)
+
+(def element ModalWindowChristmasTree () layout=true
+	(scope
+		(macro STAGE_SIZE)
+		(event startShow)
+		(event startHide)
+	)
+
+	(style
+		(bind width "stageWidth") (bind height "stageHeight")
+		(align = "center") (alpha = 0)
+		(bind alpha "0" (event "startShow"))
+	)
+
+	(controller $Animation
+		(bindcall play duration=0.25 delay=0.2 from="{alpha: 0}" to="{alpha: 1}" action="killAll" (event "startShow"))
+		(bindcall play duration=0.35 from="{alpha: 1}" to="{alpha: 0}" action="killAll" (event "startHide"))
+	)
+
+	(dispatch startShow on='addedToStage')
+	(dispatch startHide on='removedFromStage')
+
+	
+	(block
+		(style (width = 100%) (align = "center"))
+
+		
+		(block
+			(style (width = 100%) (marginBottom = "M"))
+
+			(element ModalWindowHeaderFullSize
+				_backButtonText = 'IDS_RETURN_TO_DOCK'
+				_hideCloseButton = true
+				_hideDivider = true
+				_paddingRight = "M"
+				_paddingLeft = "M"
+				_paddingTop = "MS"
+			)
+		)
+	)
+
+
+	
+	(block
+		(class $FullsizeAbsolute)
+		(style
+			(align = "center|bottom")
+			(paddingBottom = "LS")
+		)
+
+		(block
+			(style
+				(flow = "vertical")
+				(gap = "XS")
+			)
+
+			(block
+				(style (width = 100%) (align="right"))
+				
+				(element NewYearCinematicModeButton)
+			)
+
+			(element DecorationSlotsContainer)
+
+		)
+	)
+
+	
+	(block
+		(class $FullsizeAbsolute)
+		(style
+			(align = "left|bottom")
+			(paddingBottom = "LS")
+			(paddingLeft = "{1280:SXS, 1920:LS}") 
+		)
+
+		(element ChristmasTreeRewardsContainer)
+	)
+)
+
+(def element NewYearCinematicModeButton() layout=true
+	(scope
+		(macro MOUSE_HANDLER_SCOPE "'CinematicModeButton_'")
+	)
+
+	(style
+		(flow = "horizontal")
+		(gap = "XS")
+		(align = "middle")
+		(padding = "XS")
+	)
+
+	(controller $Animation
+		(bindcall play  duration=0.1
+						action="kill"
+						from="{ alpha: 1 }"
+						to="{ alpha: 0.7 }"
+						watch=false
+						reverse="!CinematicModeButton_rollOver"
+						(bind trigger "CinematicModeButton_rollOver")
+		)
+		(bindcall play  duration=0.1
+						action="kill"
+						from="{ alpha: 0.7 }"
+						to="{ alpha: 0.5 }"
+						watch=false
+						reverse="!CinematicModeButton_mouseDown"
+						(bind trigger "CinematicModeButton_mouseDown")
+		)
+	)
+
+	(controller $Tooltip
+			(bind renderer "'SimpleStatusTooltip'")
+			(args
+				_text = "'IDS_CHRISTMAS_TREE_CINEMATIC_MODE_BUTTON_TOOLTIP'"
+				_unifiedStatus = "SC.Ui_styles.UNIFIED_STATUS.MOUSE_LEFT"
+			)
+			(macro DEFAULT_TOOLTIP_BEHAVIOUR "0")
+			(align="top|right")
+		)
+
+	(block
+		(style
+			(width = 24px)
+			(height = 24px)
+			(marginTop = 1px)
+			(backgroundImage = 'url:../ny_2027/christmas_tree/icons/cinematic_button.png')
+		)
+	)
+
+	(tf
+		(class $TextDefaultNM)
+
+		(style
+			(alpha = "TA")
+		)
+		(bind text "'IDS_CHRISTMAS_TREE_CINEMATIC_MODE_BUTTON'")
+	)
+
+	(macro MOUSE_HANDLER
+		_prefix = "'CinematicModeButton_'"
+		_soundSet = "'button_secondary'"
+		_methods = "[	{	type: 'inputMapping.onRequest',
+							name: 'startCinematicView',
+							args: {}
+						}]"
+	)
+)

@@ -1,0 +1,47 @@
+<port_constants.xml>
+	<DestroyerByPort>
+		<ship
+				level="1">
+			<position
+					translation="-106.1831 0.0000 17.9697"
+					rotation="0.0000 -2.9541 0.0000"
+					applyDockYOffset="False" />
+		</ship>
+	</DestroyerByPort>
+	<AirCarrierByPort>
+		<ship
+				level="1">
+			<position
+					translation="-107.3708 0.0000 19.9663"
+					rotation="0.0000 -2.9541 0.0000"
+					applyDockYOffset="False" />
+		</ship>
+	</AirCarrierByPort>
+	<BattleshipByPort>
+		<ship
+				level="1">
+			<position
+					translation="-107.3708 0.0000 19.9663"
+					rotation="0.0000 -2.9541 0.0000"
+					applyDockYOffset="False" />
+		</ship>
+	</BattleshipByPort>
+	<CruiserByPort>
+		<ship
+				level="1">
+			<position
+					translation="-107.3708 0.0000 19.9663"
+					rotation="0.0000 -2.9541 0.0000"
+					applyDockYOffset="False" />
+		</ship>
+	</CruiserByPort>
+	<SubmarineByPort>
+		<ship
+				level="1">
+			<position
+					translation="-106.1831 0.0000 17.9697"
+					rotation="0.0000 -2.9541 0.0000"
+					applyDockYOffset="False" />
+		</ship>
+	</SubmarineByPort>
+</port_constants.xml>

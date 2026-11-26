@@ -1,0 +1,730 @@
+<NewYear2027_IceGift_new.xml>
+	<trajectoryType>	Elliptic	</trajectoryType>
+	<inner>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4000 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4000 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</inner>
+	<outer>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4000 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4000 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</outer>
+	<tags />
+	<weapons />
+	<hulls />
+	<castZoom />
+	<inner>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4000 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4000 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</inner>
+	<outer>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4000 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4000 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</outer>
+	<weapons />
+	<hulls />
+	<castZoom />
+	<inner>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</inner>
+	<outer>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</outer>
+	<weapons />
+	<hulls />
+	<castZoom />
+	<inner>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</inner>
+	<outer>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</outer>
+	<weapons />
+	<hulls />
+	<castZoom />
+	<inner>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</inner>
+	<outer>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</outer>
+	<weapons />
+	<hulls />
+	<castZoom />
+	<inner>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</inner>
+	<outer>
+		<minFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</minFov>
+		<maxFov>
+			<backwardResistance>	0.0000	</backwardResistance>
+			<backwardResistanceTime>	0.0000	</backwardResistanceTime>
+			<bevelAngle>	0.0000	</bevelAngle>
+			<bevelRange>	0.0000	</bevelRange>
+			<defaultPitch>	-8.0000	</defaultPitch>
+			<defaultYaw>	-45.0000	</defaultYaw>
+			<forwardResistance>	0.0000	</forwardResistance>
+			<forwardResistanceTime>	0.0000	</forwardResistanceTime>
+			<horizontalResistance>	0.0000	</horizontalResistance>
+			<horizontalResistanceTime>	0.0000	</horizontalResistanceTime>
+			<inclineH>	0.0000	</inclineH>
+			<inclineV>	0.0000	</inclineV>
+			<maxPitch>	10.0000	</maxPitch>
+			<maxYaw>	70.0000	</maxYaw>
+			<minPitch>	-90.0000	</minPitch>
+			<minPosY>	0.0000	</minPosY>
+			<minYaw>	-60.0000	</minYaw>
+			<pitchInfluenceOnHeight>	0.0000	</pitchInfluenceOnHeight>
+			<posCenter>	-14.2000 -1.4100 6.3500	</posCenter>
+			<semiAxisH>	2.5000	</semiAxisH>
+			<semiAxisV>	2.5000	</semiAxisV>
+			<verticalResistance>	0.0000	</verticalResistance>
+			<verticalResistanceTime>	0.0000	</verticalResistanceTime>
+			<zoomControllerCoef>	1.0000	</zoomControllerCoef>
+		</maxFov>
+		<ignoreControllerPitch>	false	</ignoreControllerPitch>
+		<ignoreHeightMultiplier>	false	</ignoreHeightMultiplier>
+		<lockOnDefaultPitch>	true	</lockOnDefaultPitch>
+		<lockOnDefaultYaw>	true	</lockOnDefaultYaw>
+		<lookOnCenter>	false	</lookOnCenter>
+	</outer>
+	<weapons />
+	<hulls />
+	<castZoom />
+</NewYear2027_IceGift_new.xml>

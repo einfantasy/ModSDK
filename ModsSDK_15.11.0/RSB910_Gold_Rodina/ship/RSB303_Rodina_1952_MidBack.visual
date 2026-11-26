@@ -1,0 +1,1579 @@
+<RSB303_Rodina_1952_MidBack.visual>
+	<skeleton>
+		<node>
+			<identifier>	Scene Root	</identifier>
+			<transform>
+				<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+				<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+				<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+				<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+			</transform>
+			<node>
+				<identifier>	MidBack	</identifier>
+				<transform>
+					<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+					<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+					<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+					<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+				</transform>
+				<node>
+					<identifier>	HP_Flagpole	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 2.6693 -1.6037 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_1	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	-0.0775 1.6220 1.3065 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_10	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.1688 1.8649 0.8735 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_11	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.3807 1.2433 -1.4773 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_12	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.3807 1.2433 -1.4773 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_13	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.3259 1.3799 -1.6640 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_14	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.3259 1.3799 -1.6640 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_15	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.0965 0.9354 -2.7358 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_16	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.0965 0.9354 -2.7358 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_17	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.0965 0.9354 -2.8772 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_18	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.0965 0.9354 -2.8772 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_2	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0775 1.6220 1.3065 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_3	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.1688 1.8649 1.1794 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_4	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.1688 1.8649 1.1794 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_5	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.3197 1.4786 0.9681 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_6	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.3197 1.4786 0.9681 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_7	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.3063 1.3360 0.9028 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_8	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.3063 1.3360 0.9028 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RD_9	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.1688 1.8649 0.8735 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_1	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 1.2015 2.0651 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_10	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	-0.3783 0.9883 -1.9435 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_11	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	0.3783 0.9883 -1.9435 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_12	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	0.0000 1.1349 -3.1053 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_2	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 1.3353 1.3940 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_3	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 1.9632 1.0448 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_4	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	-0.4242 0.9015 0.9021 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_5	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.4242 0.9015 0.9021 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_6	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	-0.6675 0.9172 0.0380 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_7	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.6675 0.9172 0.0380 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_8	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	-0.5779 1.0872 -1.5709 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RF_9	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	0.5779 1.0872 -1.5709 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_1	</identifier>
+					<transform>
+						<row0>	0.7071 0.0000 0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-0.7071 0.0000 0.7071 0.0000	</row2>
+						<row3>	-0.7221 0.4343 3.1444 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_10	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.5999 0.6254 1.8360 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_11	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.3975 0.7281 1.3696 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_12	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.3975 0.7281 1.3696 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_13	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.3938 0.7848 0.4831 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_14	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.3938 0.7848 0.4831 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_15	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.3854 0.7848 -0.4041 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_16	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.3854 0.7848 -0.4041 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_17	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.3854 0.7848 -0.6839 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_18	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.3854 0.7848 -0.6839 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_19	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-1.1084 0.4341 -0.9633 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_2	</identifier>
+					<transform>
+						<row0>	0.7071 0.0000 -0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.7071 0.0000 0.7071 0.0000	</row2>
+						<row3>	0.7221 0.4343 3.1444 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_20	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.3854 0.7848 -0.9633 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_21	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.3854 0.7848 -0.9633 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_22	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	1.1084 0.4341 -0.9633 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_23	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-1.1052 0.4341 -1.2907 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_24	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	1.1052 0.4341 -1.2907 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_25	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.5247 0.6490 -2.3174 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_26	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.5247 0.6490 -2.3174 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_27	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.3105 0.7828 -2.5031 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_28	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.3105 0.7828 -2.5031 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_29	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.3600 0.7020 -2.8777 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_3	</identifier>
+					<transform>
+						<row0>	0.7071 0.0000 0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-0.7071 0.0000 0.7071 0.0000	</row2>
+						<row3>	-0.8263 0.4346 2.7702 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_30	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.3600 0.7020 -2.8777 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_31	</identifier>
+					<transform>
+						<row0>	-0.7071 0.0000 0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-0.7071 0.0000 -0.7071 0.0000	</row2>
+						<row3>	-0.8163 0.4347 -3.2041 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_32	</identifier>
+					<transform>
+						<row0>	-0.7071 0.0000 -0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.7071 0.0000 -0.7071 0.0000	</row2>
+						<row3>	0.8163 0.4347 -3.2041 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_33	</identifier>
+					<transform>
+						<row0>	-0.7071 0.0000 0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-0.7071 0.0000 -0.7071 0.0000	</row2>
+						<row3>	-0.8163 0.4346 -3.5772 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_34	</identifier>
+					<transform>
+						<row0>	-0.7071 0.0000 -0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.7071 0.0000 -0.7071 0.0000	</row2>
+						<row3>	0.8163 0.4346 -3.5772 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_35	</identifier>
+					<transform>
+						<row0>	-0.7071 0.0000 0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-0.7071 0.0000 -0.7071 0.0000	</row2>
+						<row3>	-0.8163 0.4346 -3.9503 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_36	</identifier>
+					<transform>
+						<row0>	-0.7071 0.0000 -0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.7071 0.0000 -0.7071 0.0000	</row2>
+						<row3>	0.8163 0.4346 -3.9503 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_4	</identifier>
+					<transform>
+						<row0>	0.7071 0.0000 -0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.7071 0.0000 0.7071 0.0000	</row2>
+						<row3>	0.8263 0.4346 2.7702 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_5	</identifier>
+					<transform>
+						<row0>	0.7071 0.0000 0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-0.7071 0.0000 0.7071 0.0000	</row2>
+						<row3>	-0.9289 0.4344 2.3962 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_6	</identifier>
+					<transform>
+						<row0>	0.7071 0.0000 -0.7071 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.7071 0.0000 0.7071 0.0000	</row2>
+						<row3>	0.9289 0.4344 2.3962 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_7	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.4494 0.5923 2.1625 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_8	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 -1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	0.4494 0.5923 2.1625 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGA_9	</identifier>
+					<transform>
+						<row0>	0.0000 0.0000 1.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	-1.0000 0.0000 0.0000 0.0000	</row2>
+						<row3>	-0.5999 0.6254 1.8360 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGM_2	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 0.7210 3.3757 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGM_3	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	0.0000 0.7681 -4.1366 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGM_4	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	0.0000 0.5345 -5.7199 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGS_1	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	-1.0054 0.5280 1.2766 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGS_10	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	0.9878 0.5280 -2.0839 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGS_2	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	1.0054 0.5280 1.2766 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGS_3	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	-0.8761 0.5925 0.4823 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGS_4	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.8761 0.5925 0.4823 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGS_5	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	-1.0824 0.5925 -0.0778 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGS_6	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	1.0824 0.5925 -0.0778 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGS_7	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	-0.8315 0.5925 -0.6827 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGS_8	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	0.8315 0.5925 -0.6827 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RGS_9	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	-0.9878 0.5280 -2.0839 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RRS_1	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 2.3257 0.8098 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RRS_2	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 2.5441 0.7155 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RRS_3	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 2.6844 -1.4295 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_RRS_4	</identifier>
+					<transform>
+						<row0>	-1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 -1.0000 0.0000	</row2>
+						<row3>	0.0000 1.9273 -1.5703 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_Ship_death_3	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 0.0000 -4.9251 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_flag_1	</identifier>
+					<transform>
+						<row0>	0.8493 -0.5022 0.1627 0.0000	</row0>
+						<row1>	0.5250 0.7714 -0.3597 0.0000	</row1>
+						<row2>	0.0551 0.3909 0.9188 0.0000	</row2>
+						<row3>	0.4996 1.8607 0.5346 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_flag_2	</identifier>
+					<transform>
+						<row0>	0.8290 0.5592 -0.0032 0.0000	</row0>
+						<row1>	-0.5231 0.7736 -0.3575 0.0000	</row1>
+						<row2>	-0.1975 0.2981 0.9339 0.0000	</row2>
+						<row3>	-0.4916 1.8519 0.5405 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_flag_3	</identifier>
+					<transform>
+						<row0>	0.8529 -0.5220 0.0016 0.0000	</row0>
+						<row1>	0.5024 0.8200 -0.2742 0.0000	</row1>
+						<row2>	0.1418 0.2347 0.9617 0.0000	</row2>
+						<row3>	0.4349 1.8531 0.5980 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_flag_4	</identifier>
+					<transform>
+						<row0>	0.8625 0.4974 -0.0930 0.0000	</row0>
+						<row1>	-0.5024 0.8200 -0.2742 0.0000	</row1>
+						<row2>	-0.0601 0.2832 0.9572 0.0000	</row2>
+						<row3>	-0.4319 1.8483 0.5997 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_flag_courtesy	</identifier>
+					<transform>
+						<row0>	0.9947 -0.1001 0.0251 0.0000	</row0>
+						<row1>	0.1030 0.9486 -0.2993 0.0000	</row1>
+						<row2>	0.0061 0.3002 0.9538 0.0000	</row2>
+						<row3>	0.5312 1.8701 0.5129 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_flag_house	</identifier>
+					<transform>
+						<row0>	0.9885 0.0642 -0.1368 0.0000	</row0>
+						<row1>	-0.1030 0.9486 -0.2993 0.0000	</row1>
+						<row2>	0.1106 0.3099 0.9443 0.0000	</row2>
+						<row3>	-0.5308 1.8665 0.5141 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_flag_nation	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 0.9659 -0.2588 0.0000	</row1>
+						<row2>	0.0000 0.2588 0.9659 0.0000	</row2>
+						<row3>	0.0000 2.6632 0.3139 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	HP_flag_rank	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 0.9659 -0.2588 0.0000	</row1>
+						<row2>	0.0000 0.2588 0.9659 0.0000	</row2>
+						<row3>	0.0000 2.4801 0.3640 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	MidBack_DeckHouse	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	MidBack_Net	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	MidBack_crack_MidFront	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+					</transform>
+					<node>
+						<identifier>	MidBack_crack_MidFront_in	</identifier>
+						<transform>
+							<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+							<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+							<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+							<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>	MidBack_crack_MidFront_DeckHouse	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+					</transform>
+					<node>
+						<identifier>	MidBack_crack_MidFront_DeckHouse_in	</identifier>
+						<transform>
+							<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+							<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+							<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+							<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>	MidBack_crack_Stern	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+					</transform>
+					<node>
+						<identifier>	MidBack_crack_Stern_in	</identifier>
+						<transform>
+							<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+							<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+							<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+							<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+						</transform>
+					</node>
+				</node>
+				<node>
+					<identifier>	MidBack_glass	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	MidBack_patch_Stern	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	MidBack_wire	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+					</transform>
+				</node>
+				<node>
+					<identifier>	MidBack_wire_flagfal	</identifier>
+					<transform>
+						<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+						<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+						<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+						<row3>	0.0000 0.0000 0.0000 1.0000	</row3>
+					</transform>
+				</node>
+			</node>
+		</node>
+	</skeleton>
+	<properties>
+		<underwaterModel>	false	</underwaterModel>
+		<abovewaterModel>	true	</abovewaterModel>
+	</properties>
+	<boundingBox>
+		<min>	-1.3328 -0.7449 -9.9040	</min>
+		<max>	1.3328 2.7577 6.4479	</max>
+	</boundingBox>
+	<renderSets>
+		<renderSet>
+			<name>	MidBack	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_DeckHouse	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_DeckHouse	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_DeckHouse	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952_deckhouse.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_DeckHouse_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_DeckHouse	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_DeckHouse	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952_deckhouse.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_DeckHouse_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_DeckHouse	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_DeckHouse	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952_deckhouse.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_DeckHouse_lod3	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_DeckHouse	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_DeckHouse	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952_deckhouse.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_Net	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_Net	</node>
+			</nodes>
+			<material>
+				<identifier>	GRID_Misc	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C005_Grid_2_alpha.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_Net_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_Net	</node>
+			</nodes>
+			<material>
+				<identifier>	GRID_Misc	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C005_Grid_2_alpha.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_Net_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_Net	</node>
+			</nodes>
+			<material>
+				<identifier>	GRID_Misc	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C005_Grid_2_alpha.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_DeckHouse	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_DeckHouse	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_DeckHouse	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952_deckhouse.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_DeckHouse_in	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_DeckHouse_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_DeckHouse_in_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_DeckHouse_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_DeckHouse_in_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_DeckHouse_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_DeckHouse_in_lod3	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_DeckHouse_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_DeckHouse_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_DeckHouse	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_DeckHouse	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952_deckhouse.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_DeckHouse_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_DeckHouse	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_DeckHouse	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952_deckhouse.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_DeckHouse_lod3	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_DeckHouse	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_DeckHouse	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952_deckhouse.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_in	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_in_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_in_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_in_lod3	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_MidFront_lod3	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_MidFront	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_Stern	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_Stern	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_Stern_in	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_Stern_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_Stern_in_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_Stern_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_Stern_in_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_Stern_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_Stern_in_lod3	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_Stern_in	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Crack_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C002_Razlom.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_Stern_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_Stern	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_Stern_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_Stern	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_crack_Stern_lod3	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_crack_Stern	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_glass	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_glass	</node>
+			</nodes>
+			<material>
+				<identifier>	SHIPGLASS_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C034_Glass_Ship_alpha.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_glass_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_glass	</node>
+			</nodes>
+			<material>
+				<identifier>	SHIPGLASS_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C034_Glass_Ship_alpha.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_glass_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_glass	</node>
+			</nodes>
+			<material>
+				<identifier>	SHIPGLASS_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/C034_Glass_Ship_alpha.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_lod3	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_patch_Stern	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_patch_Stern	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_patch_Stern_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_patch_Stern	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_patch_Stern_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_patch_Stern	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_patch_Stern_lod3	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_patch_Stern	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPMAT_PBS_Hull	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/RSB303_Rodina_1952.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_wire	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_wire	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPWIRE_PBS_Hull_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/rus_wiresatlas_wire.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_wire_flagfal	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_wire_flagfal	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPWIRE_PBS_Hull_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/rus_wiresatlas_wire.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_wire_flagfal_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_wire_flagfal	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPWIRE_PBS_Hull_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/rus_wiresatlas_wire.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_wire_flagfal_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_wire_flagfal	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPWIRE_PBS_Hull_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/rus_wiresatlas_wire.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_wire_lod1	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_wire	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPWIRE_PBS_Hull_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/rus_wiresatlas_wire.mfm	</mfm>
+			</material>
+		</renderSet>
+		<renderSet>
+			<name>	MidBack_wire_lod2	</name>
+			<treatAsWorldSpaceObject>	false	</treatAsWorldSpaceObject>
+			<nodes>
+				<node>	MidBack_wire	</node>
+			</nodes>
+			<material>
+				<identifier>	TL2_SHIPWIRE_PBS_Hull_NoCamo	</identifier>
+				<mfm>	PnFMods/ModsSDK.zip/RSB910_Gold_Rodina/ship/rus_wiresatlas_wire.mfm	</mfm>
+			</material>
+		</renderSet>
+	</renderSets>
+	<lods>
+		<lod>
+			<extent>	17.0000	</extent>
+			<castsShadow>	true	</castsShadow>
+			<renderSets>
+				<renderSet>	MidBack	</renderSet>
+				<renderSet>	MidBack_DeckHouse	</renderSet>
+				<renderSet>	MidBack_Net	</renderSet>
+				<renderSet>	MidBack_crack_MidFront	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_DeckHouse	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_DeckHouse_in	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_in	</renderSet>
+				<renderSet>	MidBack_crack_Stern	</renderSet>
+				<renderSet>	MidBack_crack_Stern_in	</renderSet>
+				<renderSet>	MidBack_glass	</renderSet>
+				<renderSet>	MidBack_patch_Stern	</renderSet>
+				<renderSet>	MidBack_wire	</renderSet>
+				<renderSet>	MidBack_wire_flagfal	</renderSet>
+			</renderSets>
+		</lod>
+		<lod>
+			<extent>	35.0000	</extent>
+			<castsShadow>	true	</castsShadow>
+			<renderSets>
+				<renderSet>	MidBack_DeckHouse_lod1	</renderSet>
+				<renderSet>	MidBack_Net_lod1	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_DeckHouse_in_lod1	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_DeckHouse_lod1	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_in_lod1	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_lod1	</renderSet>
+				<renderSet>	MidBack_crack_Stern_in_lod1	</renderSet>
+				<renderSet>	MidBack_crack_Stern_lod1	</renderSet>
+				<renderSet>	MidBack_glass_lod1	</renderSet>
+				<renderSet>	MidBack_lod1	</renderSet>
+				<renderSet>	MidBack_patch_Stern_lod1	</renderSet>
+				<renderSet>	MidBack_wire_flagfal_lod1	</renderSet>
+				<renderSet>	MidBack_wire_lod1	</renderSet>
+			</renderSets>
+		</lod>
+		<lod>
+			<extent>	45.0000	</extent>
+			<castsShadow>	true	</castsShadow>
+			<renderSets>
+				<renderSet>	MidBack_DeckHouse_lod2	</renderSet>
+				<renderSet>	MidBack_Net_lod2	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_DeckHouse_in_lod2	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_DeckHouse_lod2	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_in_lod2	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_lod2	</renderSet>
+				<renderSet>	MidBack_crack_Stern_in_lod2	</renderSet>
+				<renderSet>	MidBack_crack_Stern_lod2	</renderSet>
+				<renderSet>	MidBack_glass_lod2	</renderSet>
+				<renderSet>	MidBack_lod2	</renderSet>
+				<renderSet>	MidBack_patch_Stern_lod2	</renderSet>
+				<renderSet>	MidBack_wire_flagfal_lod2	</renderSet>
+				<renderSet>	MidBack_wire_lod2	</renderSet>
+			</renderSets>
+		</lod>
+		<lod>
+			<extent>	400.0000	</extent>
+			<castsShadow>	false	</castsShadow>
+			<renderSets>
+				<renderSet>	MidBack_DeckHouse_lod3	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_DeckHouse_in_lod3	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_DeckHouse_lod3	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_in_lod3	</renderSet>
+				<renderSet>	MidBack_crack_MidFront_lod3	</renderSet>
+				<renderSet>	MidBack_crack_Stern_in_lod3	</renderSet>
+				<renderSet>	MidBack_crack_Stern_lod3	</renderSet>
+				<renderSet>	MidBack_lod3	</renderSet>
+				<renderSet>	MidBack_patch_Stern_lod3	</renderSet>
+			</renderSets>
+		</lod>
+	</lods>
+</RSB303_Rodina_1952_MidBack.visual>

@@ -1,0 +1,63 @@
+<RSB303_Rodina_1952_Bow_ep.skel_ext>
+	<exported>	false	</exported>
+	<node>
+		<identifier>	EP_Death_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	0.0000 0.0000 5.7928 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	EP_Fire_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	0.0000 0.5163 7.6645 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	EP_Flood_water_right_4	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.9675 0.0000 0.2528 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	-0.2528 0.0000 0.9675 0.0000	</row2>
+			<row3>	0.7992 0.2848 6.0730 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	EP_RepairLight_left_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.1421 0.0000 0.9899 0.0000	</row0>
+			<row1>	-0.1034 0.9945 0.0148 0.0000	</row1>
+			<row2>	-0.9844 -0.1045 0.1413 0.0000	</row2>
+			<row3>	-1.0239 0.4465 4.7713 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	EP_RepairLight_right_1	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	0.1421 0.0000 -0.9899 0.0000	</row0>
+			<row1>	0.1034 0.9945 0.0148 0.0000	</row1>
+			<row2>	0.9844 -0.1045 0.1413 0.0000	</row2>
+			<row3>	1.0303 0.4461 4.7070 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	EP_WakeTrace	</identifier>
+		<parent>	Scene Root	</parent>
+		<transform>
+			<row0>	1.0000 0.0000 0.0000 0.0000	</row0>
+			<row1>	0.0000 1.0000 0.0000 0.0000	</row1>
+			<row2>	0.0000 0.0000 1.0000 0.0000	</row2>
+			<row3>	0.0000 0.0000 9.6004 1.0000	</row3>
+		</transform>
+	</node>
+</RSB303_Rodina_1952_Bow_ep.skel_ext>

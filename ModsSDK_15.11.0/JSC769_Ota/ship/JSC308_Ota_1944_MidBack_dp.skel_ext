@@ -1,0 +1,23 @@
+<JSC308_Ota_1944_MidBack_dp.skel_ext>
+	<exported>	false	</exported>
+	<node>
+		<identifier>	DP_midfront_left	</identifier>
+		<parent>	MidBack	</parent>
+		<transform>
+			<row0>	0.0009 1.0000 0.0000 0.0000	</row0>
+			<row1>	-0.9999 0.0009 -0.0112 0.0000	</row1>
+			<row2>	-0.0112 0.0000 0.9999 0.0000	</row2>
+			<row3>	-0.5029 0.1269 -1.1476 1.0000	</row3>
+		</transform>
+	</node>
+	<node>
+		<identifier>	DP_midfront_right	</identifier>
+		<parent>	MidBack	</parent>
+		<transform>
+			<row0>	0.0015 1.0000 0.0000 0.0000	</row0>
+			<row1>	0.9999 -0.0015 -0.0126 0.0000	</row1>
+			<row2>	-0.0126 0.0000 -0.9999 0.0000	</row2>
+			<row3>	0.5030 0.1270 -1.1480 1.0000	</row3>
+		</transform>
+	</node>
+</JSC308_Ota_1944_MidBack_dp.skel_ext>

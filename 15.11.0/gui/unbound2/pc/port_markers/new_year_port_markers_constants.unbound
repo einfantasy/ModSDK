@@ -1,0 +1,25 @@
+(def constant NY_25_MARKER_REGION_SIZE 64)
+(def constant NY_25_MARKER_SIZE 40)
+(def constant NY_25_MARKER_ICON_SIZE 24)
+
+(def constant NY_MARKER_REGION_SIZE 50)
+(def constant NY_MARKER_SIZE 50)
+(def constant NY_MARKER_ICON_SIZE 50)
+
+(def constant REGION_BACKGROUND_COLOR 0xFFFFFFFF)
+
+(def constant BACKGROUND_EFFECT_COLOR_DEFAULT 0x10000000)
+(def constant BACKGROUND_EFFECT_COLOR_HOVER 0x10FFFFFF)
+
+(def constant MARKER_ANIMATION_DURATION 0.07)
+
+(def macro PULL_EVENT_STATE (_markerState:expression)
+	(var isIdle:bool =							"_markerState == SC.Common.NY_MARKER_STATE.IDLE")
+	(var isLocked:bool =						"_markerState == SC.Common.NY_MARKER_STATE.LOCKED")
+	(var isMissed:bool =						"_markerState == SC.Common.NY_MARKER_STATE.MISSED")
+	(var isCompleted:bool =						"_markerState == SC.Common.NY_MARKER_STATE.COMPLETED")
+	(var isRewardAvailable:bool =				"_markerState == SC.Common.NY_MARKER_STATE.REWARD_AVAILABLE")
+	(var isLockedByAccountLevel:bool =			"_markerState == SC.Common.NY_MARKER_STATE.LOCKED_ACCOUNT_LEVEL")
+	(var isLockedByConnection:bool =			"_markerState == SC.Common.NY_MARKER_STATE.LOCKED_CONNECTION_LOST")
+	(var isRewardAvailableAndCompleted:bool =	"_markerState == SC.Common.NY_MARKER_STATE.REWARD_AVAILABLE_COMPLETED")
+)

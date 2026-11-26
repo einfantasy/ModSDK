@@ -1,0 +1,12 @@
+<JSA303_Akagi_1941_Bow.model>
+	<visual>	PnFMods/ModsSDK.zip/JSA718_Akagi/ship/JSA303_Akagi_1941_Bow.visual	</visual>
+	<animations>
+		<animation>	content/animation_state_machines/gameplay/japan/ship/aircarrier/JSA303_Akagi_1941/JSA303_Akagi_1941_Bow.ssm	</animation>
+	</animations>
+	<dyes />
+	<skeletonExtenders>
+		<skeletonExtender>	PnFMods/ModsSDK.zip/JSA718_Akagi/ship/JSA303_Akagi_1941_Bow.skel_ext	</skeletonExtender>
+		<skeletonExtender>	PnFMods/ModsSDK.zip/JSA718_Akagi/ship/JSA303_Akagi_1941_Bow_ep.skel_ext	</skeletonExtender>
+	</skeletonExtenders>
+	<metaData>	Wargaming.net	</metaData>
+</JSA303_Akagi_1941_Bow.model>

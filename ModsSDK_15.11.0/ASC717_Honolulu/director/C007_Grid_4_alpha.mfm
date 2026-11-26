@@ -1,0 +1,7 @@
+<C007_Grid_4_alpha.mfm>
+	<fx>	PnFMods/ModsSDK.zip/ASC717_Honolulu/director/grid_alpha.fx	</fx>
+	<collisionFlags>	0	</collisionFlags>
+	<property>	diffuseMap
+		<Texture>	PnFMods/ModsSDK.zip/ASC717_Honolulu/director/C007_Grid_4_alpha_a.dds	</Texture>
+	</property>
+</C007_Grid_4_alpha.mfm>

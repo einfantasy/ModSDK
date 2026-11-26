@@ -1,0 +1,10 @@
+<FSC306_Latouche_Treville_1955_wire.mfm>
+	<fx>	PnFMods/ModsSDK.zip/FSC720_Latouche_Treville/ship/wire_material.fx	</fx>
+	<collisionFlags>	0	</collisionFlags>
+	<property>	diffuseMap
+		<Texture>	PnFMods/ModsSDK.zip/FSC720_Latouche_Treville/ship/FSC306_Latouche_Treville_1955_a.dds	</Texture>
+	</property>
+	<property>	metallicGlossMap
+		<Texture>	PnFMods/ModsSDK.zip/FSC720_Latouche_Treville/ship/default_wires_mg.dds	</Texture>
+	</property>
+</FSC306_Latouche_Treville_1955_wire.mfm>

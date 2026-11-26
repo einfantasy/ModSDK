@@ -1,0 +1,10 @@
+<ASC308_Honolulu_1942_Stern.model>
+	<visual>	PnFMods/ModsSDK.zip/ASC717_Honolulu/ship/ASC308_Honolulu_1942_Stern.visual	</visual>
+	<animations />
+	<dyes />
+	<skeletonExtenders>
+		<skeletonExtender>	PnFMods/ModsSDK.zip/ASC717_Honolulu/ship/ASC308_Honolulu_1942_Stern.skel_ext	</skeletonExtender>
+		<skeletonExtender>	PnFMods/ModsSDK.zip/ASC717_Honolulu/ship/ASC308_Honolulu_1942_Stern_ep.skel_ext	</skeletonExtender>
+	</skeletonExtenders>
+	<metaData>	Wargaming.net	</metaData>
+</ASC308_Honolulu_1942_Stern.model>

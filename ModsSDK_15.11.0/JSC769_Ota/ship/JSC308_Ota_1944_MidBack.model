@@ -1,0 +1,11 @@
+<JSC308_Ota_1944_MidBack.model>
+	<visual>	PnFMods/ModsSDK.zip/JSC769_Ota/ship/JSC308_Ota_1944_MidBack.visual	</visual>
+	<animations />
+	<dyes />
+	<skeletonExtenders>
+		<skeletonExtender>	PnFMods/ModsSDK.zip/JSC769_Ota/ship/JSC308_Ota_1944_MidBack.skel_ext	</skeletonExtender>
+		<skeletonExtender>	PnFMods/ModsSDK.zip/JSC769_Ota/ship/JSC308_Ota_1944_MidBack_dp.skel_ext	</skeletonExtender>
+		<skeletonExtender>	PnFMods/ModsSDK.zip/JSC769_Ota/ship/JSC308_Ota_1944_MidBack_ep.skel_ext	</skeletonExtender>
+	</skeletonExtenders>
+	<metaData>	Wargaming.net	</metaData>
+</JSC308_Ota_1944_MidBack.model>

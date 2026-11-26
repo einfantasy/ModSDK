@@ -1,0 +1,88 @@
+(def element NewYearPortMarkersContainer()
+	(element PortMarkersContainer
+		_interactiveComponentClass = "CC.interactiveNewYearMarker"
+		_interactiveRenderer = "'InteractiveObjectNewYearRoutePortMarker'"
+	)
+)
+
+(def element InteractiveObjectNewYearRoutePortMarker(_markerEntity:gfx, _ioState:number)
+	(name = 'InteractiveObjectNewYearRoutePortMarker')
+	(scope
+		(macro MOUSE_HANDLER_SCOPE "'IO_NewYearRoutePortMarker_'")
+		(macro PULL_INTERACTIVE_OBJECT_STATES "_ioState") 
+
+		
+		(var newYearMarkerComponent:gfx = "_markerEntity ? _markerEntity.interactiveNewYearMarker : null" (event "_markerEntity.evUpdated"))
+		(var markerType:str = "newYearMarkerComponent ? newYearMarkerComponent.type : null" (event "newYearMarkerComponent.evChanged"))
+
+		
+		(var newYearEventEntity:gfx = "$datahub.getPrimaryEntity(CC.newYearEvent, markerType)" (event "newYearMarkerComponent.evChanged"))
+		(var newYearEventComponent:gfx = "newYearEventEntity ? newYearEventEntity.newYearEvent : null" (event "newYearEventEntity.evChanged"))
+		(var markerState:number = "newYearEventComponent ? newYearEventComponent.state : SC.Common.NY_MARKER_STATE.IDLE" (event "newYearEventComponent.evChanged"))
+
+		(macro PULL_EVENT_STATE "markerState")
+	)
+
+	(style
+		(height = "NY_MARKER_REGION_SIZE") (width = "NY_MARKER_REGION_SIZE")
+	)
+
+	(controller $Animation
+		(bindcall play duration=0.15 from={alpha: 0} to={alpha: 1} init=true watch=false)
+	)
+
+	
+	(block
+		(class $FullsizeAbsolute)
+		(style
+			(alpha = 0.001)
+			(backgroundColor = "REGION_BACKGROUND_COLOR")
+		)
+	)
+
+	
+	(controller $Instance
+		(bind renderer "'NewYearPortMarkerView'")
+
+		(args
+			_type = "markerType"
+			_markerState = "markerState"
+			_isRollOver = "IO_NewYearRoutePortMarker_rollOver || isRollOver"
+		)
+	)
+
+	(macro MOUSE_HANDLER
+		_prefix = "'IO_NewYearRoutePortMarker_'"
+	)
+)
+
+(def element NewYearPortMarkerView(_type:str='', _markerState:number=0, _isRollOver:bool=false) layout=true
+	(scope
+		(macro PULL_EVENT_STATE "_markerState") 
+
+		
+		(var isRewardAvailableState:bool = "isRewardAvailable || isRewardAvailableAndCompleted")
+
+		
+		(var iconImage:str = "'url:../port_markers/new_year/icons/' + _type + (isRewardAvailableState ? '_has_reward' : '') + '.png'")
+
+		(var ctRollOver:dict = "{	redMultiplier: 1,	greenMultiplier: 1,	blueMultiplier: 1,	alphaMultiplier: 1,
+									redOffset: 45,	greenOffset: 45,	blueOffset: 45,		alphaOffset: 0 }")
+	)
+
+	(style
+		(width = "NY_MARKER_REGION_SIZE") (height = "NY_MARKER_REGION_SIZE")
+		(align = "center|middle")
+	)
+
+	
+	(block
+		(style
+			(bind width "NY_MARKER_ICON_SIZE") (bind height "NY_MARKER_ICON_SIZE")
+
+			(backgroundSize = "fill")
+			(bind backgroundImage "iconImage")
+		)
+		(bind colorTransform "_isRollOver ? ctRollOver : {}")
+	)
+)
